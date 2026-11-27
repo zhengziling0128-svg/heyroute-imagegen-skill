@@ -1,0 +1,4 @@
+interface:
+  display_name: "HeyRoute Image Generation"
+  short_description: "Generate images through HeyRoute API"
+  default_prompt: "Generate this image through my configured HeyRoute image API:"
